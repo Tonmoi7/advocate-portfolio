@@ -33,6 +33,12 @@ html {
 body {
   margin: 0;
   min-width: 320px;
+  line-height: 1.5;
+}
+
+::selection {
+  background: rgba(197, 164, 109, 0.35);
+  color: var(--navy);
 }
 
 button,
@@ -49,6 +55,11 @@ a {
 img {
   display: block;
   max-width: 100%;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(197, 164, 109, 0.55);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {

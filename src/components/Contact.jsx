@@ -74,19 +74,6 @@ export default function Contact() {
 
             <div className="contact-detail">
 
-              <Phone />
-
-              <div>
-                <span>Phone</span>
-                <a href="tel:+919678854557">
-                  +91 9678854557
-                </a>
-              </div>
-
-            </div>
-
-            <div className="contact-detail">
-
               <Mail />
 
               <div>
@@ -106,24 +93,14 @@ export default function Contact() {
                 <span>Office Address</span>
 
                 <p>
-                  Chamber / Office No., Building Name,
-                  Near High Court, Guwahati, Assam – 788010
+                  Chamber / Office No.
+                  Guwahati, Assam – 788010
                 </p>
               </div>
 
             </div>
 
           </div>
-
-          <a
-            href="https://wa.me/919800000000"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="button button-whatsapp"
-          >
-            <MessageCircle size={19} />
-            Chat on WhatsApp
-          </a>
 
         </div>
 
@@ -180,7 +157,7 @@ export default function Contact() {
 
             <textarea
               name="message"
-              rows="4"
+              rows="3"
               value={form.message}
               onChange={handleChange}
               placeholder="Briefly describe your legal query"

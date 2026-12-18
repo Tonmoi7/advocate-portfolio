@@ -63,7 +63,7 @@ function WhyWorkWithMe() {
           <h2>Values That Guide Every Case</h2>
 
           <p>
-            As a young advocate building my practice,
+            As a practising advocate building my career,
             I dedicate personal attention and thorough
             preparation to every client matter.
           </p>
@@ -126,6 +126,7 @@ export default function App() {
               <button
                 className="icon-button"
                 onClick={() => setPolicy(null)}
+                aria-label="Close policy dialog"
               >
                 <X size={22} />
               </button>

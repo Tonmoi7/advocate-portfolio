@@ -22,7 +22,7 @@ export default function Footer({ onOpenPolicy }) {
 
               <Scale size={24} />
 
-              <span>Adv. Deepraj Konwar</span>
+              <span>Adv. Deepraj K.</span>
 
             </div>
 
@@ -56,12 +56,8 @@ export default function Footer({ onOpenPolicy }) {
 
             <div className="footer-contact">
 
-              <a href="tel:+91 9678854557">
-                +91 9678854557
-              </a>
-
-              <a href="mailto:advocate.name@yourdomain.in">
-                advocate.name@yourdomain.in
+              <a href="mailto:attorney.dk@hotmail.com">
+                attorney.dk@hotmail.com
               </a>
 
               <span>Guwahati, Assam, India</span>
@@ -75,7 +71,7 @@ export default function Footer({ onOpenPolicy }) {
         <div className="footer-bottom">
 
           <p>
-            © 2026 Adv. Deepraj Konwar. All rights reserved.
+            © 2026 Adv. Deepraj K. , All rights reserved.
           </p>
 
           <div>

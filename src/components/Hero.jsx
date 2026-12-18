@@ -11,7 +11,7 @@ export default function Hero() {
             <span></span>
 
             <p>
-              Hello, I am Advocate Deepraj Konwar
+              Hello, This is Attorney Deepraj K.
             </p>
           </div>
 
@@ -46,8 +46,9 @@ export default function Hero() {
           <div className="framed-image">
 
             <img
-              src="https://lh3.googleusercontent.com/aida/ALJJyrCYaHRSWM0xGeUqZSjhk9MSIOgEbDFdiNuOuI0_cK6zhO6d6DPz01GZco5aSZ4ght7WSjEqC6KoGQCkeCB4sI9grWedEsQLgS3OYSivxH70gsdwZzBDFIlARM6zZBRPqerxdKc3LsqfGxkOK6HqspHHHWsQYePEWwDinsy6xoZOgO_Fq2Hnf3z4zpqmwZ0Lk5mBW5IFFbbpuQukXyOe5_qbUk95lgXNgQZ6eAy4m8ix8tgVynWqQfTx2BlyKN2dDS8w"
+              src={`${import.meta.env.BASE_URL}images/first-image.png`}
               alt="Advocate portrait"
+              loading="eager"
             />
 
           </div>

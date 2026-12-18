@@ -25,7 +25,7 @@ export default function Navbar() {
         <a href="#home" className="brand">
           <Scale className="brand-icon" size={25} />
 
-          <span>Adv. Deepraj Konwar</span>
+          <span>Adv. Deepraj K.</span>
         </a>
 
         <nav className="desktop-nav">
@@ -52,6 +52,7 @@ export default function Navbar() {
             onClick={() => setMenuOpen(!menuOpen)}
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
           >
             {menuOpen ? <X /> : <Menu />}
           </button>
@@ -61,7 +62,7 @@ export default function Navbar() {
       </div>
 
       {menuOpen && (
-        <nav className="mobile-nav">
+        <nav className="mobile-nav" id="mobile-navigation">
 
           {links.map(([name, link]) => (
             <a

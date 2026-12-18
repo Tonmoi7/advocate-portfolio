@@ -1,27 +1,20 @@
 import {
   Scale,
   Gavel,
-  Users,
   House,
-  ShieldCheck,
-  FileText
+  ShieldCheck
 } from "lucide-react";
 
 const areas = [
   {
     icon: Scale,
     title: "Civil Law",
-    text: "Assistance with civil suits, recovery matters, injunctions, and contractual disputes before District and Civil Courts."
+    text: "Assistance with civil suits."
   },
   {
     icon: Gavel,
     title: "Criminal Law",
-    text: "Support with bail applications, magistrate court appearances, legal notices, and procedural representation under criminal law."
-  },
-  {
-    icon: Users,
-    title: "Family Law",
-    text: "Sensitive guidance on matrimonial matters, mutual consent divorce, maintenance, child custody, and family settlements."
+    text: "Support with bail applications, quashing petitions, and related matters."
   },
   {
     icon: House,
@@ -33,11 +26,6 @@ const areas = [
     title: "Consumer Law",
     text: "Filing and representing consumer complaints regarding deficiency in service, unfair trade practices, and product claims."
   },
-  {
-    icon: FileText,
-    title: "Legal Documentation",
-    text: "Careful drafting and review of contracts, affidavits, legal notices, powers of attorney, and lease deeds."
-  }
 ];
 
 export default function PracticeAreas() {
@@ -71,7 +59,7 @@ export default function PracticeAreas() {
             const Icon = area.icon;
 
             return (
-              <article className="practice-card" key={index}>
+              <article className="practice-card" key={area.title}>
 
                 <div className="practice-icon">
                   <Icon size={24} />
