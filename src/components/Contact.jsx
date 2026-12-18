@@ -78,8 +78,8 @@ export default function Contact() {
 
               <div>
                 <span>Phone</span>
-                <a href="tel:+919800000000">
-                  +91 [98XXX XXXXX]
+                <a href="tel:+919678854557">
+                  +91 9678854557
                 </a>
               </div>
 
@@ -106,8 +106,8 @@ export default function Contact() {
                 <span>Office Address</span>
 
                 <p>
-                  [Chamber / Office No., Building Name,
-                  Near District Court, City, State – PIN Code]
+                  Chamber / Office No., Building Name,
+                  Near High Court, Guwahati, Assam – 788010
                 </p>
               </div>
 

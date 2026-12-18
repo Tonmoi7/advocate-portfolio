@@ -22,13 +22,13 @@ export default function Footer({ onOpenPolicy }) {
 
               <Scale size={24} />
 
-              <span>Adv. [Your Name]</span>
+              <span>Adv. Deepraj Konwar</span>
 
             </div>
 
             <p>
               Advocate enrolled with the Bar Council
-              of [State Name]. Dedicated to ethical
+              of India. Dedicated to ethical
               and client-focused legal practice.
             </p>
 
@@ -56,15 +56,15 @@ export default function Footer({ onOpenPolicy }) {
 
             <div className="footer-contact">
 
-              <a href="tel:+919800000000">
-                +91 [98XXX XXXXX]
+              <a href="tel:+91 9678854557">
+                +91 9678854557
               </a>
 
               <a href="mailto:advocate.name@yourdomain.in">
                 advocate.name@yourdomain.in
               </a>
 
-              <span>[City, State, India]</span>
+              <span>Guwahati, Assam, India</span>
 
             </div>
 
@@ -75,7 +75,7 @@ export default function Footer({ onOpenPolicy }) {
         <div className="footer-bottom">
 
           <p>
-            © 2026 Adv. [Your Name]. All rights reserved.
+            © 2026 Adv. Deepraj Konwar. All rights reserved.
           </p>
 
           <div>
